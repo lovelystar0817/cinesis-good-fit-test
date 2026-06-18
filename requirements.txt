@@ -1,0 +1,12 @@
+# Core ranking + extraction fallback use only the Python standard library.
+# The following are needed only for the optional paths:
+
+# LLM-based extraction (Part A) — set OPENAI_API_KEY to use it
+openai>=1.40.0
+
+# Optional FastAPI surface (cinesis/api.py)
+fastapi>=0.110.0
+uvicorn>=0.29.0
+
+# Tests
+pytest>=8.0.0

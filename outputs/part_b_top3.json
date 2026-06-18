@@ -1,0 +1,87 @@
+{
+  "top_3": [
+    {
+      "rank": 1,
+      "load_id": "L03",
+      "effective_rate_per_mile": 3.098,
+      "lane": "Austin -> Corpus Christi",
+      "price": 1500.0,
+      "deadhead_to_origin_mi": 182.1,
+      "loaded_mi": 171.7,
+      "deadhead_home_mi": 130.4,
+      "total_mi": 484.3
+    },
+    {
+      "rank": 2,
+      "load_id": "L08",
+      "effective_rate_per_mile": 2.48,
+      "lane": "Dallas -> McAllen",
+      "price": 1700.0,
+      "deadhead_to_origin_mi": 0.0,
+      "loaded_mi": 462.3,
+      "deadhead_home_mi": 223.1,
+      "total_mi": 685.4
+    },
+    {
+      "rank": 3,
+      "load_id": "L02",
+      "effective_rate_per_mile": 2.418,
+      "lane": "Houston -> Laredo",
+      "price": 1600.0,
+      "deadhead_to_origin_mi": 224.8,
+      "loaded_mi": 293.0,
+      "deadhead_home_mi": 143.9,
+      "total_mi": 661.7
+    }
+  ],
+  "all_evaluations": [
+    {
+      "load_id": "L01",
+      "eligible": false,
+      "reason": "trailer 'Van' not run by driver",
+      "effective_rate_per_mile": null
+    },
+    {
+      "load_id": "L02",
+      "eligible": true,
+      "reason": "eligible",
+      "effective_rate_per_mile": 2.418
+    },
+    {
+      "load_id": "L03",
+      "eligible": true,
+      "reason": "eligible",
+      "effective_rate_per_mile": 3.098
+    },
+    {
+      "load_id": "L04",
+      "eligible": false,
+      "reason": "trailer 'Van' not run by driver",
+      "effective_rate_per_mile": null
+    },
+    {
+      "load_id": "L05",
+      "eligible": false,
+      "reason": "trailer 'Flatbed' not run by driver",
+      "effective_rate_per_mile": null
+    },
+    {
+      "load_id": "L06",
+      "eligible": false,
+      "reason": "trailer 'Van' not run by driver",
+      "effective_rate_per_mile": null
+    },
+    {
+      "load_id": "L07",
+      "eligible": false,
+      "reason": "missing destination \u2014 cannot compute miles",
+      "effective_rate_per_mile": null
+    },
+    {
+      "load_id": "L08",
+      "eligible": true,
+      "reason": "eligible",
+      "effective_rate_per_mile": 2.48
+    }
+  ]
+}

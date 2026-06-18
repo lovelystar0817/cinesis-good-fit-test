@@ -1,0 +1,30 @@
+{
+  "current_location": "Dallas, TX",
+  "current_lat": 32.7767,
+  "current_lon": -96.797,
+  "home_base": "San Antonio, TX",
+  "home_lat": 29.4241,
+  "home_lon": -98.4936,
+  "min_rate_per_mile": 2.0,
+  "equipment_types": [
+    "Hotshot",
+    "Gooseneck"
+  ],
+  "weight_capacity_lb": 16500,
+  "lane_preferences": [
+    "Laredo",
+    "Corpus Christi",
+    "Rio Grande Valley",
+    "Midland",
+    "Odessa",
+    "South Texas (avoids North TX: Austin/Houston/Waco traffic)"
+  ],
+  "notes": {
+    "current_location": "Driver: 'I'm usually in that area, but I'm in Dallas.' Truck is currently in Dallas.",
+    "home_base": "Dispatcher: 'based out in San Antonio' -> driver: 'Yes, that's correct.'",
+    "min_rate_per_mile": "Driver: 'As long as it's above $2 per mile, I'll consider it.' The dispatcher's '$4/mile' is sales talk, not the driver's floor.",
+    "equipment_types": "Driver: 'I run a hotshot gooseneck trailer.' Runs hotshot + gooseneck; does NOT run Van or Flatbed.",
+    "weight_capacity_lb": "IMPLIED, not stated. A 1-ton hotshot gooseneck typically maxes ~16,500 lb payload. Used as the capacity ceiling.",
+    "lane_preferences": "Soft preference for South TX lanes; treated as a tie-breaker, not a hard filter, since the task's hard filters are equipment/weight/rate."
+  }
+}
